@@ -1,1 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" role="img" aria-labelledby="title"><title id="title">Porodični budžet</title><defs><linearGradient id="b" x2="1" y2="1"><stop stop-color="#244e79"/><stop offset="1" stop-color="#0d1c2b"/></linearGradient><linearGradient id="a" x2="0" y2="1"><stop stop-color="#57e7af"/><stop offset="1" stop-color="#08a58b"/></linearGradient></defs><rect width="192" height="192" fill="url(#b)"/><path d="M20 73 84 21l52 40V29h11v42l25 20" stroke="#f4fbff" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" fill="none"/><g fill="#279fef"><circle cx="68" cy="65" r="12"/><path d="M42 120V91q0-13 16-13h20q16 0 16 13v29Z"/></g><g fill="#32d6a0"><circle cx="104" cy="65" r="12"/><path d="M85 120V91q0-13 16-13h12q16 0 16 13v29Z"/></g><g fill="#f0f8ff"><circle cx="76" cy="91" r="9"/><path d="M62 122v-13q0-10 14-10t14 10v13Z"/><circle cx="105" cy="98" r="7"/><path d="M93 121v-9q0-9 12-9t12 9v9Z"/></g><path d="M130 99V68h10v31m4 0V53h10v46m4 0V40h10v59" fill="url(#a)"/><circle cx="149" cy="106" r="22" fill="#ffd568" stroke="#ffebaa" stroke-width="3"/><text x="149" y="115" text-anchor="middle" font-family="Arial,sans-serif" font-weight="bold" font-size="26" fill="#18304a">€</text><path d="M14 121Q78 106 129 123T179 119" fill="none" stroke="#4ee6ad" stroke-width="5"/><text x="96" y="152" text-anchor="middle" font-family="Arial,sans-serif" font-weight="bold" font-size="20" fill="#fff">Porodični</text><text x="96" y="176" text-anchor="middle" font-family="Arial,sans-serif" font-weight="bold" font-size="24" fill="#59e6ae">Budžet</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">Porodični budžet</title>
+  <desc id="desc">Navy app icon with a white house and a green euro coin.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0c2569"/>
+      <stop offset="1" stop-color="#071640"/>
+    </linearGradient>
+    <linearGradient id="white" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#e9ecfa"/>
+    </linearGradient>
+    <linearGradient id="green" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7cf06b"/>
+      <stop offset="1" stop-color="#17c167"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#bg)"/>
+  <g transform="translate(0 0)">
+    <rect x="336" y="122" width="40" height="90" rx="6" fill="url(#white)"/>
+    <path fill="url(#white)" d="M256 92L452 254Q464 264 455 276Q446 287 434 278L400 250V410Q400 424 386 424H126Q112 424 112 410V250L78 278Q66 287 57 276Q48 264 60 254L232 112Q244 102 256 92Z"/>
+    <circle cx="256" cy="320" r="76" fill="url(#green)" stroke="#e9ecfa" />
+    <circle cx="256" cy="320" r="60" fill="none" stroke="#0a3f3a" stroke-opacity="0.25" stroke-width="6"/>
+    <g fill="none" stroke="#08184a" stroke-width="15" stroke-linecap="round">
+      <path d="M288 288A40 40 0 1 0 288 352"/>
+      <path d="M214 308H262M214 334H262"/>
+    </g>
+  </g>
+</svg>
