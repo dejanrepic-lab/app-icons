@@ -1,21 +1,30 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
   <title id="title">Portfolio Tracker</title>
-  <desc id="desc">Navy app icon with a white letter P and three rising green bars.</desc>
+  <desc id="desc">Navy app icon with a large white letter P, a green arrow rising from its stem and three rising green bars.</desc>
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#173a66"/>
-      <stop offset="1" stop-color="#071a33"/>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0c2569"/>
+      <stop offset="1" stop-color="#071640"/>
     </linearGradient>
-    <linearGradient id="growth" x1="0" y1="1" x2="1" y2="0">
-      <stop offset="0" stop-color="#14b8a6"/>
-      <stop offset="1" stop-color="#4ade80"/>
+    <linearGradient id="letter" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#e9ecfa"/>
+    </linearGradient>
+    <linearGradient id="arrow" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#22c55e"/>
+      <stop offset="1" stop-color="#86f36b"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7cf06b"/>
+      <stop offset="1" stop-color="#17c167"/>
     </linearGradient>
   </defs>
   <rect width="512" height="512" fill="url(#bg)"/>
-  <g transform="translate(-14 0)">
-    <path fill="#fff" fill-rule="evenodd" d="M150 100H284C354 100 404 144 404 210S354 320 284 320H220V412H150ZM220 160V260H280C310 260 332 241 332 210S310 160 280 160Z"/>
-    <rect x="264" y="364" width="32" height="48" rx="7" fill="url(#growth)"/>
-    <rect x="304" y="340" width="32" height="72" rx="7" fill="url(#growth)"/>
-    <rect x="344" y="316" width="32" height="96" rx="7" fill="url(#growth)"/>
+  <g transform="translate(-18 0)">
+    <path fill="url(#letter)" fill-rule="evenodd" d="M101 92Q101 82 111 82H285C352 82 397 124 397 180S352 279 285 279H183V356C158 376 138 402 127 432H111Q101 432 101 422ZM183 142V220H273C302 220 321 204 321 181S302 142 273 142Z"/>
+    <path fill="url(#arrow)" d="M142 432C164 388 200 362 250 339C320 309 372 284 412 244L388 228L473 201L457 284L437 263C396 300 332 330 272 352C212 375 172 400 142 432Z"/>
+    <path fill="url(#bar)" d="M209 393Q209 386 216 383L262 371Q279 367 279 381V423Q279 433 269 433H219Q209 433 209 423Z"/>
+    <path fill="url(#bar)" d="M296 363Q296 356 303 353L346 343Q363 339 363 356V423Q363 433 353 433H306Q296 433 296 423Z"/>
+    <path fill="url(#bar)" d="M380 328Q380 320 387 316L425 301Q448 292 448 316V423Q448 433 438 433H390Q380 433 380 423Z"/>
   </g>
 </svg>
